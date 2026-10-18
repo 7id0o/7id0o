@@ -289,10 +289,10 @@ That pipeline is interesting all the way down.
 ## `Stats`
 
 ```text
-CTFs played       : 00+        # replace
-challenges solved : 000+       # replace
-languages touched : 00+        # replace
-projects built    : 00+        # replace
+CTFs played       : idk like 30+
+challenges solved : countless ig
+languages touched : many
+projects built    : 16
 hours debugging   : undefined
 sleep schedule    : corrupted
 ```
