@@ -57,12 +57,18 @@ PyTorch · TensorFlow · Ollama · Local and remote inference
 **Hardware & embedded**  
 ESP32 · Arduino · Sensors · Serial communication
 
+
 ## GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=7id0o&show_icons=true&hide_border=true&theme=github_dark&hide=commits" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7id0o&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=7id0o&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7id0o&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
 </p>
+
+## Contributions
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=7id0o&theme=github-compact&hide_border=true&area=true)
+
 
 ---
 
