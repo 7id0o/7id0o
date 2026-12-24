@@ -27,7 +27,7 @@ CTF player and challenge author.
 
 Primary categories: **REV / PWN / MALWARE / MOBILE**
 
-Team: [Sh4d0w5](https://github.com/7id0o)
+Team: JordanSec
 
 ## Languages
 
