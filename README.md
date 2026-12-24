@@ -59,9 +59,9 @@ ESP32 · Arduino · Sensors · Serial communication
 
 ## GitHub
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=7id0o&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7id0o&layout=compact&hide_border=true&theme=transparent&langs_count=8" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=7id0o&show_icons=true&hide_border=true&theme=github_dark&hide=commits" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7id0o&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
 </p>
 
 ---
